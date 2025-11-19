@@ -6,7 +6,7 @@ if (isset($_GET['id'])) {
     $id = intval($_GET['id']);
 
     // Hapus data
-    mysqli_query($conn, "DELETE FROM alumni WHERE id = $id");
+    mysqli_query($conn, "DELETE FROM rrq WHERE id = $id");
 
     // Menyusun ulang ID agar urut lagi dari 1
     mysqli_query($conn, "SET @num := 0");
